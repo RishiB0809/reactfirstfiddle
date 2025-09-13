@@ -1,0 +1,391 @@
+.navbar {
+    background: #00000082 !important;
+}
+
+.navbar-nav li {
+    padding: 0 30px;
+}
+
+.navbar-nav li a {
+    color: #fff;
+    padding: 13px;
+    margin: 0 -9px;
+    text-transform: uppercase;
+
+}
+
+a:hover {
+    background-color: orange;
+    color: black;
+    font-size: 16px;
+}
+
+.franch {
+    border: 2px solid yellow;
+}
+
+.weblogo {
+    width: 65px;
+}
+
+.moblogo {
+    display: none;
+}
+
+@media(max-width:768px) {
+    .moblogo {
+        display: block;
+
+    }
+
+    .weblogo {
+        display: none;
+    }
+
+    .navbar {
+        background: orange !important;
+    }
+}
+
+.img123 {
+    width: 80%;
+}
+
+.x {
+    text-align: center;
+    padding-top: 20px;
+    text-transform: uppercase;
+    font-family: "prague";
+    letter-spacing: 3px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.b {
+    line-height: 35px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    text-align: justify;
+}
+
+.c {
+    background: url("https://pn-paul.netlify.app/image/img%20background.jpg");
+    width: 100%;
+    padding: 150px 0;
+}
+
+.d {
+    line-height: 35px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+}
+
+.e {
+    line-height: 40px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.icon {
+    font-size: 40px;
+    margin: 10px 0;
+    padding: 6px;
+    color: orange;
+}
+
+/* about  */
+.ip {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3)), url('https://pn-paul.netlify.app/image/ourimage.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.ip h1 {
+    color: aliceblue;
+    font-size: 77px;
+    font-weight: 100px;
+    font-family: sans;
+    text-transform: uppercase;
+
+}
+
+/* cont2 */
+.once {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.para2 {
+    line-height: 1.9;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-size: 15px;
+    text-align: justify;
+
+}
+
+.img2 {
+    padding-left: 30px;
+    padding-top: 12px;
+}
+
+/* cont3 */
+
+.cont3 {
+    background: url("https://pn-paul.netlify.app/image/gamebanner.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    margin-top: 40px;
+
+}
+
+.img3 {
+    /* width: 100%; */
+    padding: 150px 0;
+
+}
+
+.img3 p {
+    line-height: 2.8;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-size: 15px;
+    margin-left: 290px;
+    padding-right: 290px;
+}
+
+/* cont4 */
+.cont4 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+}
+
+.cont4 h1 {
+    padding-bottom: 30px;
+}
+
+.cont4 p {
+    line-height: 2.8;
+    text-align: justify;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    font-size: 15px;
+    padding-left: 10px;
+    /* width: 100%; */
+
+}
+
+/* cont5 */
+.cont5 p {
+    line-height: 1.9;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+    font-size: 17px;
+    text-align: justify;
+}
+/* Ourteam */
+
+
+.a {
+    background-image: url("https://pn-paul.netlify.app/image/new-our-team.jpg");
+    width: 100%;
+    height: 630px;
+    background-position: center;
+    background-size: cover;
+}
+
+.h {
+    text-align: center;
+    padding-top: 295px;
+    font-size: 1.5cm;
+    font-family: prague;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.p1 {
+
+    line-height: 35px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    text-align: justify;
+}
+
+.i1 {
+    background: url(https://pn-paul.netlify.app/image/YPAshok.jpg);
+    width: 100%;
+    height: 8.8cm;
+    background-position: center;
+    background-size: cover;
+}
+
+.i2 {
+    background: url(https://pn-paul.netlify.app/image/B.R.-Sachdeva.jpg);
+    width: 100%;
+    height: 8.8cm;
+    background-position: center;
+    background-size: cover;
+}
+
+.i3 {
+    background: url(https://pn-paul.netlify.app/image/Sagar-Bajaj.jpg);
+    width: 100%;
+    height: 8.8cm;
+    background-position: center;
+    background-size: cover;
+}
+
+.h1 {
+    padding-top: 7cm;
+    text-align: center;
+    color: #fff;
+    font-size: 25px;
+}
+
+.p2 {
+    padding-top: 5px;
+    text-align: center;
+    color: #fff;
+}
+.i4 {
+    background: url(https://pn-paul.netlify.app/image/JAY-PHOTO-1-1.jpg);
+    width: 100%;
+    height: 8.8cm;
+    background-position: center;
+    background-size: cover;
+}
+.i5 {
+    background: url(https://pn-paul.netlify.app/image/vibhutiPR.jpg);
+    width: 100%;
+    height: 8.8cm;
+    background-position: center;
+    background-size: cover;
+} 
+/* Pressrelease */
+.a {
+    background-image: url(https://pn-paul.netlify.app/image/press-new-1.jpg);
+    width: 100%;
+    height: 630px;
+    background-position: center;
+    background-size: cover;
+}
+
+.h {
+    text-align: center;
+    padding-top: 295px;
+    font-size: 1.5cm;
+    font-family: prague;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.p1 {
+    line-height: 20px;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    margin-top: 20px;
+    font-weight: lighter;
+    padding-bottom: 12px;
+}
+
+.p2 {
+    letter-spacing: 1px;
+    word-spacing: 1px;
+    padding-right: 5px;
+    font-weight: lighter;
+}
+/* Contact */
+.a {
+    background-image: url(https://pn-paul.netlify.app/image/CONTACT-US.jpg);
+    width: 100%;
+    height: 630px;
+    background-position: center;
+    background-size: cover;
+}
+
+.h {
+    text-align: center;
+    padding-top: 295px;
+    font-size: 1.5cm;
+    font-family: prague;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.h1 {
+    font-family: unset;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: lighter;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.h3 {
+    font-family: unset;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: lighter;
+    line-height: 1.2;
+    text-transform: uppercase;
+    word-spacing: 1px;
+
+}
+/* Carrers */
+.a {
+    background-image: url(https://pn-paul.netlify.app/image/new-careers-1.jpg);
+    width: 100%;
+    height: 630px;
+    background-position: center;
+    background-size: cover;
+}
+
+.h {
+    text-align: center;
+    padding-top: 295px;
+    font-size: 1.5cm;
+    font-family: prague;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.d {
+    text-transform: uppercase;
+    font-family: 'prague';
+    letter-spacing: 2px;
+    font-size: 1.2cm;
+}
+
+.p1 {
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 25px;
+    font-weight: lighter;
+    font-size: 18px;
+    text-align: justify;
+}
+
+.p2 {
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 25px;
+    font-weight: lighter;
+    font-size: 18px;
+    color: black;
+    text-align: justify;
+}
